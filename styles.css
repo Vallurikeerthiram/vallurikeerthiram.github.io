@@ -89,14 +89,14 @@ main{position:relative;z-index:1}
 .exp-badge{display:inline-flex;align-items:center;gap:6px;font-family:var(--f-mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:var(--r-full);background:rgba(74,106,58,.1);color:var(--success)}
 .exp-role{font-size:.9rem;letter-spacing:.05em;color:var(--text-1);margin-bottom:.5rem;text-transform:uppercase}
 .exp-timeline{font-family:var(--f-mono);font-size:.75rem;color:var(--text-2)}
-.exp-desc{font-size:1.05rem;font-weight:300;color:var(--text-0);margin-top:1.5rem;line-height:1.8}
+.exp-desc{font-size:1.05rem;font-weight:300;color:var(--text-0);margin-top:1.5rem;line-height:1.8;text-align:justify;text-justify:inter-word}
 
 /* ── 7. PROJECT CARDS (Asymmetrical Grid) ── */
 .projects-grid{display:grid;grid-template-columns:repeat(3, 1fr);gap:2rem;margin-top:4rem;grid-auto-flow:dense}
 @media(min-width: 900px){
   .project-card.span-2 { grid-column: span 2; }
 }
-.project-card{background:var(--card-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--card-border);padding:2.5rem;display:flex;flex-direction:column;justify-content:flex-end;min-height:380px;transition:transform .35s var(--ease-out),border-color .35s ease,box-shadow .35s ease;will-change:transform}
+.project-card{background:var(--card-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--card-border);padding:2.5rem;display:flex;flex-direction:column;justify-content:flex-end;min-height:310px;transition:transform .35s var(--ease-out),border-color .35s ease,box-shadow .35s ease;will-change:transform}
 .project-card:hover{transform:translateY(-6px);border-color:var(--card-border-h);box-shadow:0 16px 32px rgba(42,31,20,.05)}
 .project-card.hidden-project{display:none}
 .projects-expanded .project-card.hidden-project{display:flex;animation:cardFadeIn .45s var(--ease-out) both}
@@ -112,15 +112,15 @@ main{position:relative;z-index:1}
 .projects-collapsing .project-card.hidden-project{opacity:0;transform:translateY(16px);transition:opacity .35s var(--ease-out),transform .35s var(--ease-out)}
 @keyframes cardFadeIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
 .card-domain{font-family:var(--f-mono);font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:var(--text-2);margin-bottom:.8rem}
-.card-name{font-family:var(--f-serif);font-size:2.2rem;font-weight:400;color:var(--text-0);line-height:1.1;margin-bottom:1rem}
+.card-name{font-family:var(--f-serif);font-size:clamp(1.65rem, 2vw, 2rem);font-weight:400;color:var(--text-0);line-height:1.15;margin-bottom:1rem}
 .card-name a{color:inherit;text-decoration:none;transition:color .2s}
 .card-name a:hover{color:var(--accent)}
 .card-time{font-family:var(--f-mono);font-size:.6rem;letter-spacing:.1em;color:var(--text-2);margin-bottom:1.5rem;display:flex;align-items:center;gap:6px}
 .card-time .dot{width:5px;height:5px;background:var(--success);border-radius:50%}.card-time .dot.off{background:var(--text-3)}
-.card-desc{font-size:.95rem;font-weight:300;color:var(--text-1);line-height:1.6;margin-bottom:2rem;flex-grow:1}
-.card-tags{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem}
+.card-desc{font-size:.95rem;font-weight:300;color:var(--text-1);line-height:1.65;margin-bottom:2rem;flex-grow:1;text-align:justify;text-justify:inter-word}
+.card-tags{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;width:100%}
 .tag{font-family:var(--f-mono);font-size:.6rem;letter-spacing:.05em;padding:6px 12px;border:1px solid var(--text-2);color:var(--text-1)}
-.tag.card-link-box{margin-left:auto;border-color:var(--text-0);color:var(--text-0);text-transform:uppercase;letter-spacing:.08em;transition:background .25s ease,color .25s ease,border-color .25s ease;display:inline-flex;align-items:center;gap:4px}
+.tag.card-link-box{margin-left:auto;border-color:var(--text-0);color:var(--text-0);text-transform:uppercase;letter-spacing:.08em;white-space:nowrap;flex-shrink:0;transition:background .25s ease,color .25s ease,border-color .25s ease;display:inline-flex;align-items:center;gap:4px}
 .tag.card-link-box:hover{background:var(--text-0);color:#f7f2ea}
 
 .view-all-btn{display:inline-flex;align-items:center;justify-content:center;gap:.8rem;margin:4rem auto 0;font-family:var(--f-mono);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-0);padding:16px 36px;border:1px solid var(--text-0);transition:all .3s var(--ease-out);cursor:pointer;background:transparent;user-select:none}
@@ -140,7 +140,7 @@ main{position:relative;z-index:1}
 .concept-name a{color:inherit;text-decoration:none;transition:color .2s}
 .concept-name a:hover{color:var(--accent)}
 .concept-time{font-family:var(--f-mono);font-size:.6rem;letter-spacing:.1em;color:var(--text-2);margin-bottom:1.2rem;display:flex;align-items:center;gap:6px}
-.concept-desc{font-size:.95rem;font-weight:300;color:var(--text-1);line-height:1.65;margin-bottom:1.8rem;flex-grow:1}
+.concept-desc{font-size:.95rem;font-weight:300;color:var(--text-1);line-height:1.65;margin-bottom:1.8rem;flex-grow:1;text-align:justify;text-justify:inter-word}
 .concept-actions{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding-top:1.2rem;border-top:1px solid var(--card-border)}
 .concept-link{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-0);transition:color .2s, transform .2s;display:inline-flex;align-items:center;gap:4px}
 .concept-link:hover{color:var(--accent);transform:translateX(3px)}

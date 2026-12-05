@@ -118,11 +118,10 @@ main{position:relative;z-index:1}
 .card-time{font-family:var(--f-mono);font-size:.6rem;letter-spacing:.1em;color:var(--text-2);margin-bottom:1.5rem;display:flex;align-items:center;gap:6px}
 .card-time .dot{width:5px;height:5px;background:var(--success);border-radius:50%}.card-time .dot.off{background:var(--text-3)}
 .card-desc{font-size:.95rem;font-weight:300;color:var(--text-1);line-height:1.6;margin-bottom:2rem;flex-grow:1}
-.card-tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.card-tags{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem}
 .tag{font-family:var(--f-mono);font-size:.6rem;letter-spacing:.05em;padding:6px 12px;border:1px solid var(--text-2);color:var(--text-1)}
-.card-actions{display:flex;justify-content:flex-end;align-items:center;gap:1rem;margin-top:1.4rem;padding-top:1rem;border-top:1px solid var(--card-border)}
-.card-link{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-2);transition:color .2s, transform .2s;display:inline-flex;align-items:center;gap:4px}
-.card-link:hover{color:var(--text-0);transform:translateX(3px)}
+.tag.card-link-box{margin-left:auto;border-color:var(--text-0);color:var(--text-0);text-transform:uppercase;letter-spacing:.08em;transition:background .25s ease,color .25s ease,border-color .25s ease;display:inline-flex;align-items:center;gap:4px}
+.tag.card-link-box:hover{background:var(--text-0);color:#f7f2ea}
 
 .view-all-btn{display:inline-flex;align-items:center;justify-content:center;gap:.8rem;margin:4rem auto 0;font-family:var(--f-mono);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-0);padding:16px 36px;border:1px solid var(--text-0);transition:all .3s var(--ease-out);cursor:pointer;background:transparent;user-select:none}
 .view-all-btn:hover{background:var(--text-0);color:#f7f2ea}

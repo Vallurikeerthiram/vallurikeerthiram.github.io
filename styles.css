@@ -172,10 +172,14 @@ main{position:relative;z-index:1}
 
 /* ── 10. CERTIFICATIONS (Minimalist) ── */
 .cert-list{margin-top:3rem;display:flex;flex-direction:column}
-.cert-row{padding:1.5rem 0;border-bottom:1px solid var(--divider);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;transition:border-color .3s ease}
+.cert-row{padding:1.5rem 0;border-bottom:1px solid var(--divider);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem 1.5rem;transition:border-color .3s ease}
+.cert-main{display:flex;flex-direction:column;gap:.35rem;min-width:0;flex:1 1 320px}
 .cert-name{font-family:var(--f-display);font-size:1.4rem;font-weight:400;color:var(--text-0);transition:transform .3s var(--ease-out), color .3s ease}
-.cert-row:hover .cert-name{transform:translateX(8px);color:var(--accent)}
-.cert-issuer{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-2);transition:color .3s ease}
+.cert-meta{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.04em;color:var(--text-2);overflow-wrap:anywhere;transition:transform .3s var(--ease-out), color .3s ease}
+.cert-row:hover .cert-name,.cert-row:hover .cert-meta{transform:translateX(8px)}
+.cert-row:hover .cert-name{color:var(--accent)}
+.cert-row:hover .cert-meta{color:var(--text-1)}
+.cert-issuer{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-2);text-align:right;transition:color .3s ease}
 .cert-row:hover .cert-issuer{color:var(--text-1)}
 
 /* ── 11. CONTACT (Massive Links & Form) ── */
